@@ -1,35 +1,46 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--=============== REMIXICONS ===============-->
-        
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="">
-
-        <title>Responsive juice website - Bedimcode</title>
-    </head>
-    <body>
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main class="main">
-            <!--==================== HOME ====================-->
-            <section class="home">
-
-            </section>
-        </main>
-
-        <!--=============== GSAP ===============-->
-        
-
-        <!--=============== MAIN JS ===============-->
-        <script src=""></script>
-    </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juiceables | Apple juice</title>
+<meta name="claude:search" content="An apple juice brand where scrolling cuts an apple, presses it and fills the bottle, with a monthly planner.">
+<meta name="description" content="An apple juice brand where scrolling cuts an apple, presses it and fills the bottle, with a monthly planner.">
+<link rel="icon" href="img/leaf.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/leaf.webp" alt="" width="38">Juiceables</a>
+  <nav aria-label="Main"><a href="#press">How it is made</a><a href="#plan">Plan</a><a href="#keep">Keep it</a></nav>
+  <a class="btn" href="#plan">Plan your month</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <h1><span><i>Get fresh</i></span> <span><i>every day</i></span></h1>
+  <img class="sp" src="img/splash.webp" alt="" width="1147" height="1300"><img class="bt" src="img/bottle.webp" alt="A tall glass bottle of red apple juice" width="510" height="1300">
+  <img class="a1" src="img/apple.webp" alt=""><img class="a2" src="img/half.webp" alt=""><img class="l1" src="img/leaf.webp" alt=""><img class="l2" src="img/leaf.webp" alt="">
+  <div class="say"><p>Red apples, pressed cold, with nothing else in the bottle.</p><a class="btn" href="#plan">Plan your month</a></div>
+</div></section>
+<section class="press" id="press" data-pin><div class="stage"><div class="wrap pw">
+  <div class="tx"><h2 id="ph">Pick</h2><p id="pt"></p></div>
+  <div class="act" aria-hidden="true"><img class="ps" src="img/splash.webp" alt=""><img class="hl" src="img/half.webp" alt=""><img class="hr" src="img/half.webp" alt=""><img class="wh" src="img/apple.webp" alt=""><div class="gl"><img src="img/bottle.webp" alt=""><img class="full" src="img/bottle.webp" alt=""></div></div>
+</div></div></section>
+<section class="plan" id="plan"><div class="wrap two"><div><h2>How thirsty are you?</h2>
+  <p>A bottle is $12. Pick how many you drink in a day and we count the month.</p>
+  <div class="seg" id="seg" role="group" aria-label="Bottles a day"></div>
+  <p class="sum" aria-live="polite"><strong id="cost"></strong> <span id="cnt"></span></p></div>
+  <div class="crate" id="crate" aria-hidden="true"></div></div></section>
+<section class="keep" id="keep"><div class="wrap two"><img src="img/half.webp" alt="Half a red apple with two seeds" width="414" height="453" loading="lazy">
+  <div><h2>Shake it first</h2><p>Real juice settles. A cloudy layer at the bottom is apple, and it belongs back in the glass.</p><p>Keep it in the fridge door. Once it's open, finish it within three days.</p></div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>Drink your apples</h2></div>
+  <p>This is a demo website. Nothing you enter is sent anywhere.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

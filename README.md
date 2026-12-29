@@ -1,12 +1,20 @@
-# 🍎 Responsive Juice Website Design
-## [Watch it on youtube](https://youtu.be/0FF6yY0lgjY)
-### 🍎 Responsive Juice Website Design
+# Juiceables
 
-- Responsive Juice Website Design Using HTML CSS & JavaScript
-- Contains CSS & GSAP animations.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+An apple juice website: scrolling cuts an apple, presses it and fills the bottle, and a planner counts a month of juice. It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/c/Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `script.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on the responsive juice website tutorial project by [Bedimcode](https://youtu.be/0FF6yY0lgjY). The page, styles and scripts were rewritten; the images come from the original.
